@@ -145,3 +145,7 @@ exports/
 web_sota/test-results/
 web_sota/playwright-report/
 web_sota/blob-report/
+
+# editor and agent backup files
+*.bak-*
+*.bak_*
